@@ -1,0 +1,51 @@
+.personal header{height:56px;gap:20px;padding-inline:24px}
+.personal .brand{letter-spacing:0;margin-right:12px}
+.personal nav{gap:24px}
+.personal nav button{font-size:14px}
+.personal .inbox{padding-top:18px}
+.personal .heading,.personal .bar,.personal .day{padding-inline:20px}
+.personal .heading h1{font-size:18px}
+.personal .heading .el-input__wrapper{background:var(--paper);border-radius:8px}
+.personal .day{font-size:13px;color:var(--secondary);padding-block:12px 6px}
+.personal .story{padding:12px 14px;gap:4px 10px;width:calc(100% - 16px);margin:0 8px;border-radius:9px}
+.personal .story.on{box-shadow:none}
+.personal .story.on strong{color:var(--accent)}
+.personal .story:after{display:none}
+.personal .story .kind{grid-column:4}
+.personal .story strong{font-size:14px;line-height:1.65}
+.personal .reader{padding-inline:clamp(24px,4vw,66px)}
+.personal .reader h2{font:650 clamp(24px,2vw,34px)/1.45 "Microsoft YaHei UI",sans-serif;letter-spacing:0;text-wrap:pretty}
+.personal .tools{min-height:52px}
+.personal .paper{padding-block:24px}
+.personal .field{grid-template-columns:68px 1fr}
+.personal .analysis .link{margin-left:78px}
+.personal .ask .flex button:before{content:none}
+.personal .composer{border-radius:12px;background:var(--paper)}
+.personal .composer button{background:var(--accent);border-radius:8px}
+.personal .composer button:disabled{background:var(--secondary)}
+.personal .setting{padding-block:15px}
+.personal .manage{padding-top:28px}
+.personal .manage>h1{margin-bottom:20px}
+.personal .manage .el-switch{--el-switch-on-color:var(--accent)}
+.personal button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media(min-width:761px){
+.personal .workspace{grid-template-columns:clamp(355px,31%,440px) minmax(0,1fr)}
+}
+@media(max-width:970px){
+.personal header{padding-inline:12px;gap:12px}.personal nav{gap:16px}.personal .brand{margin:0}
+}
+@media(max-width:760px){
+.personal header{height:auto;min-height:48px}.personal nav{overflow:auto;white-space:nowrap}
+.personal .reader{padding-inline:16px}.personal .field{display:block}.personal .analysis .link{margin:0}
+.personal .bar{gap:10px}.personal .bar select{max-width:80px}
+.personal .heading,.personal .bar{padding-inline:14px}
+}
+.personal nav .el-icon{font-size:16px}
+.personal .story strong{text-wrap:pretty;font-weight:500}
+.personal .story.on strong{font-weight:650}
+.personal .story.on .origin{font-weight:600}
+.personal .story .origin{max-width:145px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.personal .bar button.active:after{left:0}
+.personal .composer{padding:10px 12px 10px 17px}
+@media(max-width:970px){.personal nav .el-icon{display:none}}
+@media(max-width:480px){.personal nav{gap:10px}.personal nav button{font-size:13px}}

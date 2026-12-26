@@ -1,0 +1,30 @@
+{
+  "name": "news-recommendation-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch-path=design-demos/news --watch-path=src design-demos/news/build-live.mjs",
+    "type-check": "vue-tsc --noEmit",
+    "build": "vue-tsc --noEmit && node design-demos/news/build-live.mjs"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@mozilla/readability": "0.6.0",
+    "axios": "^1.9.0",
+    "element-plus": "^2.14.3",
+    "marked": "18.4.4",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "@vue/tsconfig": "^0.7.0",
+    "fflate": "0.8.4",
+    "qrcode-generator": "1.4.4",
+    "sass-embedded": "^1.89.1",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vue-tsc": "^2.2.8"
+  }
+}

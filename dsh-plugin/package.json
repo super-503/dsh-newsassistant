@@ -1,0 +1,47 @@
+{
+  "name": "dsh-news-aibase",
+  "description": "资讯助手 · 个人 Cloudflare 采集与知识库",
+  "version": "0.18.8",
+  "scripts": {
+    "prepack": "node ../frontend/design-demos/news/build-live.mjs"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "0.2.1-rc.4"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "worker.js",
+    "connection-store.js",
+    "model-profiles.js",
+    "mac-model-store.js",
+    "preferences.js",
+    "setup.js",
+    "personal-worker-bundle.zip",
+    "catalog.js",
+    "social.js",
+    "sources.js",
+    "bili.js",
+    "client.js",
+    "panel.html",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    "strict": true,
+    "allowJs": true,
+    "baseUrl": ".",
+    "paths": { "@/*": ["src/*"] },
+    "types": ["vite/client", "element-plus/global", "node"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue", "design-demos/news/**/*.ts", "design-demos/news/**/*.vue"]
+}

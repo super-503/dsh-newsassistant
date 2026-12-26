@@ -1,0 +1,20 @@
+:root {
+  --zg-space-sm: 6px;
+  --zg-space-md: 8px;
+  --zg-space-lg: 12px;
+  --zg-space-xl: 16px;
+  --zg-space-2xl: 24px;
+  --zg-text-xs: 11px;
+  --zg-text-base: 14px;
+  --zg-text-2xl: 20px;
+  --zg-weight-medium: 500;
+  --zg-weight-semibold: 600;
+  --zg-radius-2xl: 28px;
+  --zg-radius-pill: 999px;
+  --zg-duration-fast: 0.15s;
+  --zg-duration-base: 0.2s;
+  --zg-ease-m3-standard: cubic-bezier(0.2, 0, 0, 1);
+  --zg-ease-m3-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --surface-container-highest: var(--news-highlight);
+  --on-brand: var(--news-paper);
+}
