@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-**资讯助手已发布到 DSH。** 在 DSH 插件市场搜索「资讯助手」即可安装。
+**DSH 资讯助手已发布。** [下载安装包](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) · [查看所有版本](https://github.com/super-503/dsh-newsassistant/releases)
 
 把 AIBase、微信公众号、RSS / Atom 站点和 B 站 UP 主的更新汇集到 DSH 侧栏。你可以按时间顺序读文章、看视频，把值得回看的内容存到本机，也可以让模型按你关心的问题整理要点。
 
@@ -39,11 +39,17 @@
 
 ## 快速开始
 
-需要安装支持第三方插件的 DSH NEXT，并准备自己的 Cloudflare 账号。插件声明的 DSH 内核版本为 `0.2.1-rc.4`。只想试读资讯时，可以先跳过模型和飞书配置。
+需要安装支持第三方插件的 DSH NEXT，并准备自己的 Cloudflare 账号。支持的 DSH 内核版本为 `0.2.1-rc.4–5`、`0.2.2-rc.1–5` 和 `0.3.0-rc.1–5`。只想试读资讯时，可以先跳过模型和飞书配置。
 
 ### 1. 安装插件
 
-在 DSH 插件市场搜索「资讯助手」并安装。打开侧栏里的「资讯助手」，进入下一步连接个人 Worker。
+下载 [dsh-news-aibase-0.18.9.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz)，保持压缩包原样。在 DSH NEXT 的「插件 → 安装第三方插件」中填写文件的完整本地路径。按提示安装，重启后打开侧栏的「资讯助手」。
+
+如果你的插件市场已收录本插件，也可以搜索「资讯助手」安装。使用 DSH 命令行时，可以直接安装发行包。
+
+```sh
+dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz
+```
 
 <details>
 <summary>从源码构建或手动安装</summary>
@@ -87,7 +93,7 @@ Windows 和 macOS 使用同一份安装包。在 DSH NEXT 的「插件 → 安�
 
 ## 扩展渠道
 
-想订阅的渠道还没接入？欢迎自己动手添加，也可以在本仓库的 **Issues** 里和我交流。
+想订阅的渠道还没接入？欢迎自己动手添加，也可以在本仓库的 [Issues](https://github.com/super-503/dsh-newsassistant/issues) 里和我交流。
 
 - **添加 RSS / Atom 站点**　参考 [订阅源目录](worker/catalog.js) 中的现有条目，填写唯一标识、站点名称和订阅地址。确认文章链接能通过域名校验，再重新构建插件并更新个人 Worker。
 - **接入新的平台**　可以从 [前端渠道列表](frontend/design-demos/news/channels.js) 和 [Worker 采集服务](worker/service.js) 入手，参照现有渠道实现订阅、采集和展示。

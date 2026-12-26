@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-**News Assistant is available on DSH.** Search for **资讯助手** in the DSH plugin marketplace to install it.
+**DSH News Assistant is available.** [Download the plugin](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) · [All releases](https://github.com/super-503/dsh-newsassistant/releases)
 
 Read articles and watch videos from AIBase, WeChat Official Accounts, RSS and Atom feeds, and Bilibili creators in one chronological feed in the DSH sidebar. Save articles on your device, ask questions about what you’re reading, or have a model pull out the details that matter to you.
 
@@ -39,13 +39,19 @@ The preview groups headlines, cover images, and original links by source. Check 
 
 ## Getting started
 
-You’ll need a version of DSH NEXT that supports third-party plugins and a Cloudflare account of your own. The plugin declares DSH core version `0.2.1-rc.4`. You can start reading without configuring AI or Feishu.
+You’ll need a version of DSH NEXT that supports third-party plugins and a Cloudflare account of your own. Supported DSH core versions are `0.2.1-rc.4–5`, `0.2.2-rc.1–5`, and `0.3.0-rc.1–5`. You can start reading without configuring AI or Feishu.
 
 The instructions below use the Chinese labels shown in the plugin. The linked setup guides are in Chinese.
 
 ### 1. Install the plugin
 
-Search for **资讯助手** in the DSH plugin marketplace, install it, and open **资讯助手** from the sidebar.
+Download [dsh-news-aibase-0.18.9.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) and leave it compressed. In DSH NEXT, open **插件 → 安装第三方插件**, enter the full local path to the file, and follow the prompts. Restart DSH and open **资讯助手** from the sidebar.
+
+If your marketplace lists this plugin, search for **资讯助手**. You can also install the release directly from the DSH CLI.
+
+```sh
+dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz
+```
 
 <details>
 <summary>Build from source or install a local package</summary>
@@ -89,7 +95,7 @@ You can also pick RSS and Atom feeds from the built-in directory, authorize acce
 
 ## Adding sources
 
-Missing a source you’d like to follow? You’re welcome to add it yourself or open an issue in this repository to discuss it with me.
+Missing a source you’d like to follow? You’re welcome to add it yourself or [open an issue](https://github.com/super-503/dsh-newsassistant/issues) to discuss it with me.
 
 - **Add an RSS or Atom feed.** Follow the examples in the [feed directory](worker/catalog.js). Give the feed a unique key, a display name, and a URL. Check that article links pass domain validation, then rebuild the plugin and update your Worker.
 - **Integrate a new platform.** Start with the [channel list](frontend/design-demos/news/channels.js) and the [Worker collection service](worker/service.js). Use an existing channel as a reference for subscriptions, collection, and display.
