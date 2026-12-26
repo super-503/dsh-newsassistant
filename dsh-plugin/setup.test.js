@@ -9,14 +9,17 @@ import { createSetup, workerArchive } from './setup.js'
 import { createWorker } from './worker.js'
 import { connectPlugin } from '../worker/setup.mjs'
 
-function routes() {
+function routes(connection = { requestRejection: req => req.rejection }) {
   const handlers = new Map()
   apply({
     effect: callback => callback(),
-    webServer: { register: ({ path, handler }) => handlers.set(path, handler) },
-    connection: { requestRejection: req => req.rejection }
+    webServer: { register: ({ path, handler, auth }) => {
+      assert.equal(auth, 'required')
+      handlers.set(path, handler)
+    } },
+    connection
   })
-  return async (name, method, body, rejection) => {
+  return async (name, method, body, rejection, peer) => {
     const req = Object.assign(Readable.from(body ? [Buffer.from(JSON.stringify(body))] : []), {
       method, rejection, headers: { 'content-type': 'application/json' }
     })
@@ -27,10 +30,22 @@ function routes() {
       writeHead(status) { this.statusCode = status; return this },
       end(data) { this.data = data }
     }
-    await handlers.get('/news-aibase/' + name)(req, res)
+    await handlers.get('/news-aibase/' + name)(req, res, peer)
     return res
   }
 }
+
+test('DSH Web 通过已认证连接提供面板和部署包，拒绝缺失或失效的连接', async () => {
+  const call = routes({})
+  const controller = new AbortController()
+  const peer = { signal: controller.signal }
+  assert.equal((await call('panel', 'GET')).statusCode, 401)
+  assert.equal((await call('worker', 'POST', {})).statusCode, 401)
+  assert.equal((await call('personal-worker.zip', 'GET', null, null, peer)).statusCode, 200)
+  assert.equal((await call('panel', 'GET', null, null, peer)).headers['Content-Type'], 'text/html; charset=utf-8')
+  controller.abort()
+  assert.equal((await call('panel', 'GET', null, null, peer)).statusCode, 401)
+})
 
 test('下载返回插件内的 Worker ZIP，并沿用 DSH 连接校验', async () => {
   const call = routes()

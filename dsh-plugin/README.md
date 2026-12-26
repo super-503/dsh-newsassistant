@@ -6,12 +6,12 @@ Read articles and watch videos in DSH. A personal Cloudflare Worker collects upd
 
 ## 安装与使用 · Installation
 
-在 DSH NEXT 中打开「插件 → 安装第三方插件」，填写[预构建安装包](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz)的本地路径。使用 DeepSeek Harness 命令行时也可以运行下方命令。
+在 DSH NEXT 中打开「插件 → 安装第三方插件」，填写[预构建安装包](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz)的本地路径。使用 DeepSeek Harness 命令行时也可以运行下方命令。
 
 To install from the terminal, use the DSH CLI with the explicit version.
 
 ```sh
-dsh plugin add dsh-news-aibase@0.18.9
+dsh plugin add dsh-news-aibase@0.18.10
 ```
 
 安装后打开「资讯助手 → 采集管理 → 服务连接」，部署或连接自己的 Worker。不要公开访问密钥或登录二维码。

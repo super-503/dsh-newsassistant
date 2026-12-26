@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-**DSH News Assistant is available.** [Download the plugin](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) · [All releases](https://github.com/super-503/dsh-newsassistant/releases)
+**DSH News Assistant is available.** [Download the plugin](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz) · [All releases](https://github.com/super-503/dsh-newsassistant/releases)
 
 Read articles and watch videos from AIBase, WeChat Official Accounts, RSS and Atom feeds, and Bilibili creators in one chronological feed in the DSH sidebar. Save articles on your device, ask questions about what you’re reading, or have a model pull out the details that matter to you.
 
@@ -45,12 +45,12 @@ The instructions below use the Chinese labels shown in the plugin. The linked se
 
 ### 1. Install the plugin
 
-Download [dsh-news-aibase-0.18.9.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) and leave it compressed. In DSH NEXT, open **插件 → 安装第三方插件**, enter the full local path to the file, and follow the prompts. Restart DSH and open **资讯助手** from the sidebar.
+Download [dsh-news-aibase-0.18.10.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz) and leave it compressed. In DSH NEXT, open **插件 → 安装第三方插件**, enter the full local path to the file, and follow the prompts. Restart DSH and open **资讯助手** from the sidebar.
 
 If your marketplace lists this plugin, search for **资讯助手**. You can also install the release directly from the DSH CLI.
 
 ```sh
-dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz
+dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz
 ```
 
 <details>

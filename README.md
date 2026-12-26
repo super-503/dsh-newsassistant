@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-**DSH 资讯助手已发布。** [下载安装包](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz) · [查看所有版本](https://github.com/super-503/dsh-newsassistant/releases)
+**DSH 资讯助手已发布。** [下载安装包](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz) · [查看所有版本](https://github.com/super-503/dsh-newsassistant/releases)
 
 把 AIBase、微信公众号、RSS / Atom 站点和 B 站 UP 主的更新汇集到 DSH 侧栏。你可以按时间顺序读文章、看视频，把值得回看的内容存到本机，也可以让模型按你关心的问题整理要点。
 
@@ -43,12 +43,12 @@
 
 ### 1. 安装插件
 
-下载 [dsh-news-aibase-0.18.9.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz)，保持压缩包原样。在 DSH NEXT 的「插件 → 安装第三方插件」中填写文件的完整本地路径。按提示安装，重启后打开侧栏的「资讯助手」。
+下载 [dsh-news-aibase-0.18.10.tgz](https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz)，保持压缩包原样。在 DSH NEXT 的「插件 → 安装第三方插件」中填写文件的完整本地路径。按提示安装，重启后打开侧栏的「资讯助手」。
 
 如果你的插件市场已收录本插件，也可以搜索「资讯助手」安装。使用 DSH 命令行时，可以直接安装发行包。
 
 ```sh
-dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.9/dsh-news-aibase-0.18.9.tgz
+dsh plugin add https://github.com/super-503/dsh-newsassistant/releases/download/v0.18.10/dsh-news-aibase-0.18.10.tgz
 ```
 
 <details>

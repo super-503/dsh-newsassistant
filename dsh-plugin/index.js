@@ -110,9 +110,14 @@ export function apply(ctx) {
   for (const [name, action] of Object.entries(routes)) {
     ctx.effect(() => ctx.webServer.register({
       kind: 'exact', path: '/news-aibase/' + name,
-      handler: async (req, res) => {
-        const rejection = ctx.connection.requestRejection(req)
-        if (rejection !== undefined) return res.writeHead(rejection).end()
+      auth: 'required',
+      handler: async (req, res, peer) => {
+        if (typeof ctx.connection.requestRejection === 'function') {
+          const rejection = ctx.connection.requestRejection(req)
+          if (rejection !== undefined) return res.writeHead(rejection).end()
+        } else if (!peer?.signal || peer.signal.aborted) {
+          return res.writeHead(401).end()
+        }
         const methods = name === 'preferences' ? ['GET','POST'] :
           [['source', 'image', 'covers', 'analyze', 'worker', 'setup', 'model-profiles'].includes(name) ? 'POST' : 'GET']
         if (!methods.includes(req.method)) return res.writeHead(405).end()
